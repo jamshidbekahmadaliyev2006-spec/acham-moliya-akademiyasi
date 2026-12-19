@@ -18,6 +18,8 @@ Barcha **Ariza qoldirish** tugmalari foydalanuvchi bergan Google Formga bevosita
 
 ## Publish oldidan tekshiring
 
-- Google Formda manzil Orion Plaza; oldingi taqdimot materialida Millat Umidi xalqaro universiteti, Bunyodkor 7G ko‘rsatilgan. To‘g‘ri manzilni tasdiqlang.
-- Kurs sanasi, narx va shartlarni menejer bilan tasdiqlang; sahifada narx va sana menejer orqali berilishi aytilgan.
+- Kurs sanalari: 9-yanvar — 7-fevral 2027, ro‘yxatdan o‘tish 8-yanvargacha. Manzil: Toshkent, Chilonzor tumani, Orion Plaza (Google Form bilan bir xil).
+- Narx va to‘lov shartlari sahifada ko‘rsatilmaydi — menejer aytadi.
+- Mijozlar logolari `assets/clients/` papkasida.
 - Production domeni ma’lum bo‘lgach Open Graph rasmiga absolute URL va canonical URL qo‘shing.
+- Netlify’dagi "Powered by Netlify" belgisi koddan emas — uni Netlify sozlamalarida o‘chiring yoki o‘z domeningizni ulang.
