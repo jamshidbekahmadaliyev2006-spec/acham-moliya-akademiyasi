@@ -181,13 +181,17 @@ details p{padding:0 22px 20px;color:var(--muted)}
 
 
 /* Qo‘shimcha bloklar */
-.goal{display:grid;grid-template-columns:.9fr 1.1fr;gap:40px;margin-top:34px;padding:34px;border-radius:24px;background:var(--paper);border:1px solid var(--line)}
-.goal h3{font-size:24px;line-height:1.2;letter-spacing:-.02em}
-.goal .goal-date{display:block;margin-top:10px;font-size:15px;color:var(--muted)}
+.goal{position:relative;overflow:hidden;display:grid;grid-template-columns:.88fr 1.12fr;gap:40px;margin-top:34px;padding:38px;border-radius:26px;color:#fff;background:
+ radial-gradient(480px 300px at 88% 0%,rgba(104,0,255,.55),transparent 65%),
+ linear-gradient(155deg,#211548 0%,#16102d 60%,var(--night) 100%);
+ border:1px solid rgba(255,255,255,.1);box-shadow:0 28px 60px -28px rgba(20,16,43,.65)}
+.goal h3{font-size:26px;line-height:1.18;letter-spacing:-.03em;color:#fff}
+.goal h3::before{content:"NATIJA";display:block;font-size:12px;font-weight:800;letter-spacing:.14em;color:var(--gold);margin-bottom:10px}
+.goal .goal-date{display:block;margin-top:12px;font-size:15px;line-height:1.5;color:rgba(255,255,255,.72)}
 .goal ul{list-style:none;margin:0;padding:0;display:grid;gap:12px}
-.goal li{display:flex;gap:12px;font-size:16px;line-height:1.45}
-.goal li:before{content:"";flex:none;width:9px;height:9px;margin-top:8px;border-radius:50%;background:var(--purple)}
-.goal li small{color:var(--muted);font-size:14px}
+.goal li{display:flex;align-items:flex-start;gap:12px;font-size:15.5px;line-height:1.45;color:rgba(255,255,255,.92)}
+.goal li:before{content:"✓";flex:none;width:24px;height:24px;margin-top:1px;border-radius:50%;display:grid;place-items:center;background:rgba(255,191,0,.18);color:var(--gold);font-size:13px;font-weight:800;border:1px solid rgba(255,191,0,.35)}
+.goal li small{color:rgba(255,255,255,.58);font-size:13.5px}
 .program{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:14px}
 .mod{display:flex;flex-direction:column;gap:12px;padding:22px 20px;border-radius:20px;background:#fff;border:1px solid var(--line);transition:transform .28s cubic-bezier(.22,1,.36,1),box-shadow .28s ease,border-color .28s}
 .mod:hover{transform:translateY(-5px);border-color:#cbbbf2;box-shadow:0 20px 38px -24px rgba(104,0,255,.28)}
@@ -325,10 +329,10 @@ details p{padding:0 22px 20px;color:var(--muted)}
    <div>
     <span class="eyebrow"><i aria-hidden="true"></i>9-yanvar — 7-fevral · Toshkent, offline</span>
     <h1>Biznes pulini <em>raqamlar bilan</em> boshqaring.</h1>
-    <p class="lead">Kurs davomida o‘z kompaniyangizda boshqaruv hisobotlarini yuritasiz. 7-fevralga kelib yanvar oyi hisobotlaringiz tayyor bo‘ladi — 2027-yilni tartibli moliya bilan boshlaysiz.</p>
+    <p class="lead">7-fevralga kelib yanvar hisobotlaringiz tayyor — 2027-yilni tartibli moliya bilan boshlang.</p>
     <div class="cta-row">
      <a class="btn btn-gold btn-big track" id="heroCta" data-config-form data-event="application_form_open" data-label="hero" href="https://docs.google.com/forms/d/e/1FAIpQLScxzRUuWaylnHW13ntqt0dIUVIQrIPS8WA0UBodOYb0hv_5eg/viewform">Ariza qoldirish <svg viewBox="0 0 20 20" fill="none" aria-hidden="true"><path d="M4 10h11m-5-5 5 5-5 5" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
-     <span class="cta-note">Ro‘yxatdan o‘tish 8-yanvargacha · Menejer o‘zi qo‘ng‘iroq qiladi</span>
+     <span class="cta-note">Ro‘yxat 8-yanvargacha · Menejer qo‘ng‘iroq qiladi</span>
     </div>
     <a class="tg-link track" data-config-telegram data-event="telegram_click" data-label="hero" href="https://t.me/aqcham_admin" target="_blank" rel="noopener noreferrer">Telegram orqali savol berish →</a>
     <div class="stats">
@@ -381,13 +385,13 @@ details p{padding:0 22px 20px;color:var(--muted)}
    </div>
    <div class="chips reveal"><span class="chip"><b>+</b> Bilvosita pul oqimi</span><span class="chip"><b>+</b> Moliya modeli</span><span class="chip"><b>+</b> Sertifikat</span></div>
    <div class="goal reveal">
-    <div><h3>7-fevralga kelib siz:</h3><span class="goal-date">Kurs boshlangan kundan — 9-yanvardan — kassa va yordamchi hisobotlarni yuritishni boshlaysiz.</span></div>
+    <div><h3>7-fevralga kelib siz:</h3><span class="goal-date">9-yanvardan o‘z biznesingizda kassa va hisobotlarni yuritasiz.</span></div>
     <ul>
-     <li>Boshqaruv hisobotlarini shakllantirish mantig‘ini bilasiz</li>
-     <li><span>Yanvar oyi boshqaruv hisobotlaringiz chiqadi, fevraldan moliya tartibli yuritiladi <small>(1–8-yanvardagi yordamchi hisobotlarni tiklay olsangiz)</small></span></li>
+     <li>Hisobotlar mantig‘ini aniq tushunasiz</li>
+     <li><span>Yanvar hisobotlaringiz tayyor bo‘ladi <small>(1–8-yanvarni tiklay olsangiz)</small></span></li>
      <li>Raqamlarni o‘qiysiz va tahlil qilasiz</li>
-     <li>Moliyachi yoki buxgalterga aniq vazifa berasiz</li>
-     <li>Kelajakni moliya modeli orqali rejalashtirasiz</li>
+     <li>Moliyachiga aniq vazifa berasiz</li>
+     <li>Kelajakni moliya modeli bilan rejalashtirasiz</li>
     </ul>
    </div>
   </div>
