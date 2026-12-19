@@ -556,14 +556,18 @@ details p{padding:0 22px 20px;color:var(--muted)}
   setTimeout(function(){els.forEach(function(el){var r=el.getBoundingClientRect();if(r.top<innerHeight&&r.bottom>0)el.classList.add('in')})},900);
   window.addEventListener('scroll',function(){if(window.innerHeight+window.scrollY>=document.body.offsetHeight-60)els.forEach(function(el){el.classList.add('in')})},{passive:true});
  }else els.forEach(function(el){el.classList.add('in')});
- // Mobile sticky CTA: show after hero CTA leaves, hide when final CTA/footer is visible
+ // Mobile sticky CTA: show after hero CTA leaves, hide when final CTA is visible
  var hero=document.getElementById('heroCta'),bar=document.getElementById('mobileCta'),finalBox=document.querySelector('.final-box');
- if(hero&&bar&&'IntersectionObserver' in window){
-  var pastHero=false,atFinal=false;
-  function syncBar(){bar.classList.toggle('show',pastHero&&!atFinal)}
-  new IntersectionObserver(function(en){pastHero=!en[0].isIntersecting&&en[0].boundingClientRect.top<0;syncBar()}).observe(hero);
-  if(finalBox){new IntersectionObserver(function(en){atFinal=en[0].isIntersecting||en[0].boundingClientRect.top<window.innerHeight;syncBar()},{threshold:.05}).observe(finalBox)}
- }else if(bar)bar.classList.add('show');
+ if(hero&&bar){
+  function syncBar(){
+   var pastHero=hero.getBoundingClientRect().bottom<0;
+   var atFinal=finalBox?finalBox.getBoundingClientRect().top<window.innerHeight-40:false;
+   bar.classList.toggle('show',pastHero&&!atFinal);
+  }
+  window.addEventListener('scroll',syncBar,{passive:true});
+  window.addEventListener('resize',syncBar,{passive:true});
+  syncBar();
+ }
 })();
 </script>
 </body>
